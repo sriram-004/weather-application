@@ -1,0 +1,165 @@
+/* style.css */
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #00c6fb, #005bea);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.card {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 0;
+  color: white;
+  text-align: center;
+  padding: 0 15px;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  width: 80%;
+  max-width: 500px;
+}
+
+.search input {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 50px;
+  font-size: 18px;
+  font-family: monospace;
+  outline: none;
+  text-align: center;
+}
+
+.search button {
+  background: white;
+  border: none;
+  padding: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search button img {
+  width: 20px;
+}
+
+.loading {
+  display: none;
+  color: white;
+  margin-top: 20px;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.error {
+  text-align: center;
+  color: #ff4d4d;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 10px;
+  display: none;
+  background: rgba(255, 77, 77, 0.2);
+  padding: 10px;
+  border-radius: 8px;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.weather {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+}
+
+.weather-icon {
+  width: 150px;
+  margin-top: 20px;
+}
+
+.temp {
+  font-size: 80px;
+  font-weight: bold;
+}
+
+.city {
+  font-size: 40px;
+  font-weight: 500;
+}
+
+.details {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  max-width: 600px;
+  margin-top: 30px;
+  padding: 0 40px;
+  gap: 150px;
+}
+
+.col {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.col img {
+  width: 40px;
+  height: 40px;
+}
+
+.humidity, .wind {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .details {
+    flex-direction: column;
+    gap: 10px;
+    padding: 0 15px;
+  }
+
+  .col {
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .temp {
+    font-size: 60px;
+  }
+
+  .city {
+    font-size: 28px;
+  }
+}
+.loading {
+  display: none;
+  color: white;
+  margin-top: 20px;
+  font-weight: 600;
+  font-size: 18px;
+}
